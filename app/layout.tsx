@@ -4,6 +4,7 @@ import { Navbar } from "./components/nav";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Spectral } from "next/font/google";
+import { Geist } from "next/font/google";
 import Footer from "./components/footer";
 import { ThemeProvider } from "./components/theme-switch";
 import { absoluteUrl, metaData } from "./lib/config";
@@ -12,6 +13,12 @@ const spectral = Spectral({
   subsets: ["latin"],
   weight: ["400"],
   variable: "--font-spectral",
+});
+
+const geist = Geist({
+  subsets: ["latin"],
+  weight: ["400", "500", "700"],
+  variable: "--font-geist",
 });
 
 export const metadata: Metadata = {

@@ -19,47 +19,20 @@ export default function Page() {
     <section className="mx-auto w-full max-w-[768px] space-y-16">
       <div className="space-y-7">
         <div className="space-y-4">
-          <p className="text-sm font-medium uppercase tracking-[0.16em] text-neutral-500 dark:text-neutral-400">
-            Kubernetes {/*& AWS*/} Certified • Cloud-Native Infrastructure Engineer
-          </p>
           <h1 className="title text-4xl font-semibold leading-tight text-neutral-950 dark:text-neutral-50">
-           Platforms and Infrastructure.
+           Everything Infrastructure.
           </h1>
         </div>
 
         <div className="prose prose-neutral dark:prose-invert text-lg">
+          <p>Hi, I'm Ochuko.</p>
           <p>
-            <span className="font-bold">Ochuko</span> is a Kubernetes {/*and AWS*/} certified cloud-native
-            infrastructure engineer focused on Kubernetes, Containers, Virtualization, Storage and GPUs.
+           I do a little about everything Infrastructure Engineering. Every once in a while, I write about things I am learning.
           </p>
-          <p>
-            He works on Kubernetes platforms, networking, storage,
-            virtualization, automation, observability, reliability, and
-            developer tooling for cloud-native systems.
-          </p>
-          <p>
-            I enjoy learning how production platforms work, from
-            Kubernetes networking and storage to infrastructure automation,
-            distributed systems, and platform reliability.
-          </p>
-          <p>
-            My work combines software engineering with infrastructure
-            engineering. I write Go, Python, TypeScript, Bash, and Terraform to
-            build cloud-native tools, and automate infrastructure. I also write about     <Link
-            href="/blog"
-          >
-            things I am learning.
-          </Link>
-          </p>
+        
         </div>
 
         <div className="flex flex-wrap gap-3">
-          {/* <Link
-            className="rounded-md bg-neutral-950 px-4 py-2 text-sm font-medium text-white dark:bg-white dark:text-neutral-950"
-            href="/projects"
-          >
-            View Projects
-          </Link> */}
           <Link
             className="rounded-md border border-neutral-300 px-4 py-2 text-sm font-medium dark:border-neutral-700"
             href="/blog"
